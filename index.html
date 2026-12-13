@@ -217,8 +217,8 @@ function defis(){
   const liste=[
     {t:"Le Forçat",c:"var(--rouge)",r:"Heures de selle cumulées. Une heure de VTT vaut une heure de route.",u:"h",d:1,
      x:c.map(r=>({p:r.p,v:r.h,sous:sorties(r.n)}))},
-    {t:"Le Métronome",c:"var(--vert)",r:"Nombre de semaines avec au moins une sortie.",u:"sem.",d:0,
-     x:c.map(r=>({p:r.p,v:r.sem.size,sous:sorties(r.n)}))},
+    {t:"Le Métronome",c:"var(--vert)",r:"Nombre de semaines avec au moins une sortie. À égalité, le nombre de sorties départage.",u:"sem.",d:0,
+     x:c.map(r=>({p:r.p,v:r.sem.size,t2:r.n,sous:sorties(r.n)}))},
     {t:"Le Chamois",c:"var(--ciel)",r:"Mètres de dénivelé gagnés par heure de selle, à partir de 5 heures roulées.",u:"m/h",d:0,
      x:c.filter(r=>r.h>=5).map(r=>({p:r.p,v:r.deniv/r.h,sous:fmt(r.deniv,0)+" m en "+fmt(r.h,1)+" h"}))},
     {t:"Km équivalent route",c:"var(--rouge)",r:"Kilomètres pondérés par la difficulté de la discipline. Coefficients du moment : "+(coefTxt||"en attente de sorties")+".",u:"km",d:0,
@@ -233,7 +233,7 @@ function defis(){
   for(const d of liste){
     const art=el("article","defi"); art.style.setProperty("--c",d.c);
     const tete=el("header"); tete.append(el("h2","",d.t),el("p","",d.r)); art.append(tete);
-    const tous=d.x.filter(r=>r.v>0).sort((a,b)=>b.v-a.v); tous.forEach((r,i)=>r.rang=i+1);
+    const tous=d.x.filter(r=>r.v>0).sort((a,b)=>b.v-a.v||(b.t2||0)-(a.t2||0)); tous.forEach((r,i)=>r.rang=i+1);
     const max=tous.length?tous[0].v:1, ouvert=etat.ouverts.has(d.t)||!!etat.q;
     const vus=tous.filter(cherche).slice(0,ouvert?999:5);
     if(!vus.length) art.append(el("div","vide",adherents.size?(tous.length?"Aucun cycliste pour cette recherche.":d.vide||"Pas encore de sorties relevées."):"La liste des adhérents n'est pas encore chargée."));
