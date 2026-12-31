@@ -37,8 +37,10 @@ p{margin:0}
 .fiche .quand{font:700 1.15rem var(--titre);color:#8fd3f5}
 .fiche h3{font:700 1.65rem/1.05 var(--titre)}
 .fiche .prix{font-weight:600}
+.fiche a:not(.bouton){color:#8fd3f5}
 .fiche .bouton{margin-top:auto}
 .bouton{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;border-radius:8px;background:var(--rouge);color:var(--sur);font-weight:600;text-decoration:none;align-self:flex-start}
+.fiche a:not(.bouton){color:#8fd3f5}
 .fiche .bouton{background:#d7262c;color:#fff}
 .attente{font-size:.92rem;color:var(--doux)}
 .fiche .attente{color:#c9d3e8;margin-top:auto}
@@ -124,6 +126,10 @@ function inscription(x){
   if(lienSur(x.url)&&!finie(x)){const a=el("a","bouton","S'inscrire"+(x.via?" ("+x.via+")":""));a.href=x.url;a.target="_blank";a.rel="noopener";return a;}
   return el("p","attente",finie(x)?"Épreuve passée.":"Lien d'inscription pas encore publié par le club.");
 }
+function annonce(x){
+  if(!lienSur(x.page))return null;
+  const a=el("a",null,"Voir l'annonce");a.href=x.page;a.target="_blank";a.rel="noopener";return a;
+}
 function details(x,boite){
   if(x.infos){const u=el("ul");x.infos.forEach(t=>u.append(el("li",null,t)));boite.append(u);}
   if(x.prix)boite.append(el("p","prix",x.prix));
@@ -133,7 +139,7 @@ function fiche(x){
   const f=el("article","fiche");
   f.append(el("p","quand",quand(x)),el("h3",null,x.nom),el("p",null,x.lieu+(x.club?", "+x.club:"")));
   if(x.accroche)f.append(el("p",null,x.accroche));
-  details(x,f);f.append(inscription(x));return f;
+  details(x,f);const l=annonce(x);if(l)f.append(l);f.append(inscription(x));return f;
 }
 function ligne(x){
   const d=el("details",finie(x)?"passee":""),s=el("summary"),j=el("div","jour"),i=el("div");
@@ -144,7 +150,7 @@ function ligne(x){
   c.append(el("p",null,`${quand(x)}. ${x.dep}. Organisateur : ${x.club}.`));
   if(x.champ)c.append(el("p","prix",x.champ));
   details(x,c);c.append(inscription(x));
-  if(lienSur(x.page)){const a=el("a",null,"Voir l'annonce du club");a.href=x.page;a.target="_blank";a.rel="noopener";c.append(a);}
+  const l=annonce(x);if(l)c.append(l);
   if(x.releve)c.append(el("p","note","Informations relevées le "+fmt(x.releve,{day:"numeric",month:"long",year:"numeric"})+"."));
   d.append(s,c);return d;
 }

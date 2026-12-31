@@ -6,15 +6,21 @@
   {
    "date": "2027-01-07",
    "nom": "Championnat national e-cyclisme FSGT",
-   "lieu": "En ligne, sur Zwift",
+   "lieu": "De chez soi, sur Zwift",
    "dep": "En ligne",
    "cat": "E-cyclisme",
    "club": "Collectif ECyclisme FSGT",
    "fin": "2027-03-11",
+   "une": true,
+   "accroche": "Deux mois de compétition à faire de chez soi, sur son home-trainer.",
+   "champ": "Championnat national",
+   "page": "https://www.fsgt.org/2026/12/15/championnat-national-ecyclisme-fsgt-2027/",
    "infos": [
-    "Courses le jeudi soir, retransmises sur la chaîne Twitch de la FSGT",
+    "Tous les jeudis soir, avec des montées et des descentes",
+    "Courses retransmises sur la chaîne Twitch de la FSGT",
     "16 ans minimum, home-trainer connecté, comptes Zwift et ZwiftPower",
-    "Licence omnisport FSGT 2027 demandée"
+    "Licence omnisport FSGT 2027 demandée",
+    "Horaires et règlement complet pas encore publiés"
    ],
    "prix": "10 € pour tout le championnat",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfK6iaROScjVS4ce0vzPKbA7WJyx2MqXq0SeVpb6XWibExzog/viewform",
@@ -47,10 +53,9 @@
    "dep": "Hérault (34)",
    "cat": "E-cyclisme",
    "club": "Montpellier Métropole Cyclisme",
-   "une": true,
-   "accroche": "Une soirée ouverte aussi aux spectateurs, gratuite.",
    "champ": "Championnat départemental",
    "infos": [
+    "Sur place, au magasin",
     "À partir de 17 h 30, première course à 18 h",
     "Deux billets au choix : « Challenger » ou « Spectateur »",
     "Zone commerciale Le Fenouillet, à Pérols"
