@@ -1,0 +1,539 @@
+{
+ "maj": "2026-12-31",
+ "source": "Calendrier FSGT 34 Hérault / Gard du 20/12/2026",
+ "section": [],
+ "courses": [
+  {
+   "date": "2027-01-07",
+   "nom": "Championnat national e-cyclisme FSGT",
+   "lieu": "En ligne, sur Zwift",
+   "dep": "En ligne",
+   "cat": "E-cyclisme",
+   "club": "Collectif ECyclisme FSGT",
+   "fin": "2027-03-11",
+   "infos": [
+    "Courses le jeudi soir, retransmises sur la chaîne Twitch de la FSGT",
+    "16 ans minimum, home-trainer connecté, comptes Zwift et ZwiftPower",
+    "Licence omnisport FSGT 2027 demandée"
+   ],
+   "prix": "10 € pour tout le championnat",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfK6iaROScjVS4ce0vzPKbA7WJyx2MqXq0SeVpb6XWibExzog/viewform",
+   "via": "formulaire Google",
+   "licence": "Numéro de licence demandé dans le formulaire",
+   "releve": "2026-12-31"
+  },
+  {
+   "date": "2027-01-16",
+   "nom": "National de cyclo-cross FSGT",
+   "lieu": "Montceau-les-Mines",
+   "dep": "Saône-et-Loire (71)",
+   "cat": "Cyclo-cross",
+   "club": "FSGT",
+   "fin": "2027-01-17",
+   "champ": "Championnat national"
+  },
+  {
+   "date": "2027-01-17",
+   "nom": "XC Nîmes Mas d'Escattes, 1re manche du CGVTT",
+   "lieu": "Nîmes (Mas d'Escattes)",
+   "dep": "Gard (30)",
+   "cat": "VTT",
+   "club": "EC Nîmes"
+  },
+  {
+   "date": "2027-01-22",
+   "nom": "Soirée Zwift Challenge, championnat FSGT de l'Hérault d'e-cyclisme",
+   "lieu": "Pérols (Ride & Co / Giant Store)",
+   "dep": "Hérault (34)",
+   "cat": "E-cyclisme",
+   "club": "Montpellier Métropole Cyclisme",
+   "une": true,
+   "accroche": "Une soirée ouverte aussi aux spectateurs, gratuite.",
+   "champ": "Championnat départemental",
+   "infos": [
+    "À partir de 17 h 30, première course à 18 h",
+    "Deux billets au choix : « Challenger » ou « Spectateur »",
+    "Zone commerciale Le Fenouillet, à Pérols"
+   ],
+   "prix": "Gratuit, inscription obligatoire",
+   "url": "https://my.weezevent.com/soiree-zwift-challenge-5e-edition-x-championnat-departemental-fsgt-e-velo",
+   "via": "Weezevent",
+   "releve": "2026-12-31"
+  },
+  {
+   "date": "2027-01-31",
+   "nom": "XC des Terres de Sommières",
+   "lieu": "Sommières",
+   "dep": "Gard (30)",
+   "cat": "VTT",
+   "club": "Lattitude VTT"
+  },
+  {
+   "date": "2027-02-14",
+   "nom": "La Ronde du Piémont Cévenol, 2e édition",
+   "lieu": "Pompignan",
+   "dep": "Gard (30)",
+   "cat": "Cyclosportive",
+   "club": "Montpellier Métropole Cyclisme",
+   "une": true,
+   "infos": [
+    "33 km et 400 m de D+, 65 km et 800 m, ou 97 km et 1 200 m",
+    "Départ à 11 h",
+    "Ouverte aux licenciés (FSGT, FFC, UFOLEP, FFTri) et aux non-licenciés, à partir de 16 ans",
+    "Ravitaillements, chronométrage et repas d'après-course inclus"
+   ],
+   "prix": "De 20 à 30 € ; +10 € dès le 15 janvier, puis encore +10 € dès le 10 février",
+   "url": "https://montpelliermetropolecyclisme.com/produit/la-ronde-du-piemont-cevenol-ed2/",
+   "via": "site du club",
+   "licence": "Une inscription par personne : nom, date de naissance, fédération, numéro de licence et club",
+   "releve": "2026-12-31"
+  },
+  {
+   "date": "2027-02-21",
+   "nom": "L'Hortus",
+   "lieu": "Valflaunès",
+   "dep": "Hérault (34)",
+   "cat": "Cyclosportive",
+   "club": "Montagnac AC"
+  },
+  {
+   "date": "2027-02-28",
+   "nom": "GP de Tautavel",
+   "lieu": "Tautavel",
+   "dep": "Pyrénées-Orientales (66)",
+   "cat": "Course sur route",
+   "club": "Cyclo-club de Rivesaltes"
+  },
+  {
+   "date": "2027-02-28",
+   "nom": "GP d'ouverture Ets Leclerc",
+   "lieu": "Valréas",
+   "dep": "Vaucluse (84)",
+   "cat": "Course sur route",
+   "club": "Vélo Club Valréassien",
+   "infos": [
+    "Circuit de 9 km : 80, 63 ou 54 km selon la catégorie",
+    "Dossards de 12 h à 13 h 15, premier départ à 13 h 30",
+    "Non-licenciés acceptés avec un certificat médical"
+   ],
+   "prix": "10 € avec une licence FSGT, 15 € sinon",
+   "url": "https://www.helloasso.com/associations/velo-club-valreassien/evenements/grand-prix-d-ouverture-ets-leclerc-2027-1",
+   "via": "HelloAsso",
+   "licence": "Licence en cours de validité à présenter",
+   "releve": "2026-12-31"
+  },
+  {
+   "date": "2027-03-14",
+   "nom": "GP de Méjannes-lès-Alès",
+   "lieu": "Méjannes-lès-Alès",
+   "dep": "Gard (30)",
+   "cat": "Course sur route",
+   "club": "Vélo Club Alésien"
+  },
+  {
+   "date": "2027-03-14",
+   "nom": "La Santa",
+   "lieu": "Saint-Drézéry",
+   "dep": "Hérault (34)",
+   "cat": "Randonnée",
+   "club": "Club de Saint-Drézéry"
+  },
+  {
+   "date": "2027-03-28",
+   "nom": "La Montagnacoise",
+   "lieu": "Montagnac",
+   "dep": "Hérault (34)",
+   "cat": "Cyclosportive",
+   "club": "Montagnac AC"
+  },
+  {
+   "date": "2027-03-29",
+   "nom": "Le Tour de Marcoule",
+   "lieu": "Marcoule (Visiatome)",
+   "dep": "Gard (30)",
+   "cat": "Course sur route",
+   "club": "VC Les 3C"
+  },
+  {
+   "date": "2027-04-04",
+   "nom": "GP de Carnas",
+   "lieu": "Carnas",
+   "dep": "Gard (30)",
+   "cat": "Course sur route",
+   "club": "OLR (On Lâche Rien)"
+  },
+  {
+   "date": "2027-04-10",
+   "nom": "Randonnée gravel L'Anthracite",
+   "lieu": "Saint-Julien-de-Cassagnas",
+   "dep": "Gard (30)",
+   "cat": "Gravel",
+   "club": "Amicale Cycliste Gard Cévennes",
+   "fin": "2027-04-11",
+   "infos": [
+    "30, 60 ou 120 km"
+   ]
+  },
+  {
+   "date": "2027-04-11",
+   "nom": "GP de Sète",
+   "lieu": "Sète",
+   "dep": "Hérault (34)",
+   "cat": "Course sur route",
+   "club": "Guidon Sportif Sétois",
+   "champ": "Championnat départemental",
+   "infos": [
+    "Circuit de 2 km"
+   ]
+  },
+  {
+   "date": "2027-04-18",
+   "nom": "Rando Team Baudille Cycliste 34",
+   "lieu": "Lieu à préciser",
+   "dep": "Hérault (34)",
+   "cat": "Randonnée",
+   "club": "Team Baudille Cycliste 34"
+  },
+  {
+   "date": "2027-04-25",
+   "nom": "GP de Domessargues",
+   "lieu": "Domessargues",
+   "dep": "Gard (30)",
+   "cat": "Course sur route",
+   "club": "EC Nîmes",
+   "infos": [
+    "Minimes (U15) avec le groupe 3"
+   ]
+  },
+  {
+   "date": "2027-04-25",
+   "nom": "Col du Lac",
+   "lieu": "Castries",
+   "dep": "Hérault (34)",
+   "cat": "Randonnée",
+   "club": "CC Castries"
+  },
+  {
+   "date": "2027-05-01",
+   "nom": "Bikeyard Taillade",
+   "lieu": "Cournonterral",
+   "dep": "Hérault (34)",
+   "cat": "Montée chronométrée",
+   "club": "C4H2",
+   "infos": [
+    "Le plus grand nombre de montées en 6 heures"
+   ]
+  },
+  {
+   "date": "2027-05-01",
+   "nom": "Championnat inter-régions, course du matin",
+   "lieu": "Toulon",
+   "dep": "Var (83)",
+   "cat": "Course sur route",
+   "club": "Commission cycliste 06",
+   "champ": "Championnat inter-régions"
+  },
+  {
+   "date": "2027-05-01",
+   "nom": "Championnat inter-régions, contre-la-montre nocturne",
+   "lieu": "Nice",
+   "dep": "Alpes-Maritimes (06)",
+   "cat": "Contre-la-montre",
+   "club": "Commission cycliste 06",
+   "champ": "Championnat inter-régions"
+  },
+  {
+   "date": "2027-05-02",
+   "nom": "GP de Nice",
+   "lieu": "Nice",
+   "dep": "Alpes-Maritimes (06)",
+   "cat": "Course sur route",
+   "club": "Commission cycliste 06",
+   "infos": [
+    "Classement général aux points pour ceux qui ont fait les trois épreuves"
+   ]
+  },
+  {
+   "date": "2027-05-09",
+   "nom": "Circuit minier",
+   "lieu": "Alès",
+   "dep": "Gard (30)",
+   "cat": "Course sur route",
+   "club": "Vélo Club Alésien"
+  },
+  {
+   "date": "2027-05-15",
+   "nom": "Ultra gravel en Cévennes",
+   "lieu": "Vélodrome des Taillades",
+   "dep": "Gard (30)",
+   "cat": "Gravel",
+   "club": "Amicale Cycliste Gard Cévennes",
+   "fin": "2027-05-16",
+   "infos": [
+    "200 km et 4 000 m de D+"
+   ]
+  },
+  {
+   "date": "2027-05-15",
+   "nom": "Tour des Vallées Azuréennes",
+   "lieu": "La Roque-Esclapon",
+   "dep": "Var (83)",
+   "cat": "Course sur route",
+   "club": "Tour des Vallées Azuréennes",
+   "fin": "2027-05-17"
+  },
+  {
+   "date": "2027-05-16",
+   "nom": "Randonnée gravel de Gignac",
+   "lieu": "Gignac",
+   "dep": "Hérault (34)",
+   "cat": "Gravel",
+   "club": "Montagnac AC"
+  },
+  {
+   "date": "2027-05-23",
+   "nom": "Rando Vailhauquoise",
+   "lieu": "Vailhauquès",
+   "dep": "Hérault (34)",
+   "cat": "Randonnée",
+   "club": "Vélo-Club Vailhauquois 2000"
+  },
+  {
+   "date": "2027-05-23",
+   "nom": "GP de Fontès",
+   "lieu": "Fontès",
+   "dep": "Hérault (34)",
+   "cat": "Course sur route",
+   "club": "VCC Béziers",
+   "champ": "Championnat régional"
+  },
+  {
+   "date": "2027-06-02",
+   "nom": "On D'cols, montée de Cazevieille",
+   "lieu": "Saint-Jean-de-Cuculles",
+   "dep": "Hérault (34)",
+   "cat": "Montée chronométrée",
+   "club": "Montpellier Métropole Cyclisme"
+  },
+  {
+   "date": "2027-06-06",
+   "nom": "GP de Sernhac",
+   "lieu": "Sernhac",
+   "dep": "Gard (30)",
+   "cat": "Course sur route",
+   "club": "EC Nîmes",
+   "infos": [
+    "Minimes (U15) avec le groupe 3"
+   ]
+  },
+  {
+   "date": "2027-06-13",
+   "nom": "Randonnée des 3 Vallées",
+   "lieu": "Jacou",
+   "dep": "Hérault (34)",
+   "cat": "Randonnée",
+   "club": "Vélo Club de Jacou"
+  },
+  {
+   "date": "2027-06-20",
+   "nom": "La Quissacoise",
+   "lieu": "Quissac",
+   "dep": "Gard (30)",
+   "cat": "Randonnée",
+   "club": "Team Vélo Quissac 30"
+  },
+  {
+   "date": "2027-06-27",
+   "nom": "Course gravel TPMM",
+   "lieu": "Lieu à préciser",
+   "dep": "Hérault (34)",
+   "cat": "Gravel",
+   "club": "TPMM"
+  },
+  {
+   "date": "2027-07-03",
+   "nom": "Championnat national route et contre-la-montre",
+   "lieu": "Bussières",
+   "dep": "Loire (42)",
+   "cat": "Course sur route",
+   "club": "FSGT",
+   "fin": "2027-07-04",
+   "champ": "Championnat national"
+  },
+  {
+   "date": "2027-07-04",
+   "nom": "Montpellier – Mende, l'avant-tour",
+   "lieu": "Montpellier",
+   "dep": "Hérault (34)",
+   "cat": "Randonnée",
+   "club": "La Nuit Noire",
+   "infos": [
+    "Randonnée sur le parcours de l'étape du Tour de France"
+   ]
+  },
+  {
+   "date": "2027-07-11",
+   "nom": "Cyclo route Pays Viganais, souvenir Jean-Luc Urban",
+   "lieu": "Le Vigan (halle des sports)",
+   "dep": "Gard (30)",
+   "cat": "Cyclosportive",
+   "club": "Vélo Club Mont Aigoual Pays Viganais",
+   "infos": [
+    "70 ou 120 km, en cyclosportive ou en randosportive",
+    "Annoncée par la page FSGT 34, mais absente du calendrier officiel : affiliation à confirmer",
+    "Horaire à confirmer (7 h 30 ou 8 h 30)"
+   ],
+   "page": "https://www.facebook.com/events/1900657974587683/",
+   "releve": "2026-12-29"
+  },
+  {
+   "date": "2027-07-14",
+   "nom": "GP de Boujan",
+   "lieu": "Boujan-sur-Libron",
+   "dep": "Hérault (34)",
+   "cat": "Course sur route",
+   "club": "VCC Béziers"
+  },
+  {
+   "date": "2027-08-15",
+   "nom": "Montée de Fontfroide",
+   "lieu": "Olargues",
+   "dep": "Hérault (34)",
+   "cat": "Montée chronométrée",
+   "club": "VCC Béziers"
+  },
+  {
+   "date": "2027-08-18",
+   "nom": "Nocturne de Sète",
+   "lieu": "Sète",
+   "dep": "Hérault (34)",
+   "cat": "Course sur route",
+   "club": "Guidon Sportif Sétois",
+   "infos": [
+    "Départ à 20 h, 70 km, soit 50 tours, toutes catégories"
+   ]
+  },
+  {
+   "date": "2027-08-21",
+   "nom": "Montée du col du Layrac",
+   "lieu": "Graissessac",
+   "dep": "Hérault (34)",
+   "cat": "Montée chronométrée",
+   "club": "CC Bédarieux"
+  },
+  {
+   "date": "2027-08-22",
+   "nom": "Randonnée Saint-Louis",
+   "lieu": "Sète",
+   "dep": "Hérault (34)",
+   "cat": "Randonnée",
+   "club": "Guidon Sportif Sétois",
+   "infos": [
+    "10, 50 ou 90 km, et 60 km pour les vélos vintage"
+   ]
+  },
+  {
+   "date": "2027-08-29",
+   "nom": "Contre-la-montre solo et duo de Jacou",
+   "lieu": "Lieu à préciser",
+   "dep": "Hérault (34)",
+   "cat": "Contre-la-montre",
+   "club": "Vélo Club de Jacou"
+  },
+  {
+   "date": "2027-09-05",
+   "nom": "Contre-la-montre solo et duo de Béziers",
+   "lieu": "Béziers",
+   "dep": "Hérault (34)",
+   "cat": "Contre-la-montre",
+   "club": "VCC Béziers",
+   "infos": [
+    "27,3 km"
+   ]
+  },
+  {
+   "date": "2027-09-12",
+   "nom": "Montée du mont Saint-Clair",
+   "lieu": "Sète",
+   "dep": "Hérault (34)",
+   "cat": "Montée chronométrée",
+   "club": "Guidon Sportif Sétois"
+  },
+  {
+   "date": "2027-09-19",
+   "nom": "Montée du pic Baudille",
+   "lieu": "Montpeyroux",
+   "dep": "Hérault (34)",
+   "cat": "Montée chronométrée",
+   "club": "Team Baudille Cycliste 34"
+  },
+  {
+   "date": "2027-09-26",
+   "nom": "Contre-la-montre des Vendanges, solo et duo",
+   "lieu": "Montagnac",
+   "dep": "Hérault (34)",
+   "cat": "Contre-la-montre",
+   "club": "Montagnac AC",
+   "champ": "Championnat départemental",
+   "infos": [
+    "20 km"
+   ]
+  },
+  {
+   "date": "2027-10-03",
+   "nom": "Contre-la-montre solo et duo de Pézenas",
+   "lieu": "Pézenas",
+   "dep": "Hérault (34)",
+   "cat": "Contre-la-montre",
+   "club": "Pézenas VCLL",
+   "infos": [
+    "28 km"
+   ]
+  },
+  {
+   "date": "2027-10-10",
+   "nom": "Contre-la-montre solo et duo",
+   "lieu": "Prades-sur-Vernazobre",
+   "dep": "Hérault (34)",
+   "cat": "Contre-la-montre",
+   "club": "TPMM"
+  },
+  {
+   "date": "2027-10-24",
+   "nom": "Chrono de la Taillade",
+   "lieu": "Cournonterral",
+   "dep": "Hérault (34)",
+   "cat": "Montée chronométrée",
+   "club": "C4H2",
+   "infos": [
+    "Première montée contre la montre, deuxième en départ groupé"
+   ]
+  },
+  {
+   "date": "2027-11-07",
+   "nom": "Les Mordus de l'Hortus",
+   "lieu": "Notre-Dame-de-Londres",
+   "dep": "Hérault (34)",
+   "cat": "Randonnée",
+   "club": "Pic Saint-Loup Run'n Bike",
+   "une": true,
+   "accroche": "La section y était en 2025 et en 2026."
+  },
+  {
+   "date": "2027-11-14",
+   "nom": "La Gravember, rando gravel de la vallée de l'Hérault",
+   "lieu": "Saint-André-de-Sangonis",
+   "dep": "Hérault (34)",
+   "cat": "Gravel",
+   "club": "Team Baudille Cycliste 34"
+  },
+  {
+   "date": "2027-12-04",
+   "nom": "Randonnée du Téléthon",
+   "lieu": "Alès",
+   "dep": "Gard (30)",
+   "cat": "Randonnée",
+   "club": "Vélo Club Alésien"
+  }
+ ]
+}
