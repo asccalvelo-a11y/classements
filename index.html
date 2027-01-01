@@ -74,6 +74,15 @@ tr.podium td.rang{color:var(--or)}
 .jauge i{display:block;height:100%;border-radius:2px;background:var(--c);transition:width .5s ease}
 .valeur{font:700 1.3rem var(--titre);white-space:nowrap}
 .valeur small{font:500 .78rem var(--texte);color:var(--doux);margin-left:3px}
+.palmares{border:1px solid var(--or);background:var(--carte);border-radius:10px;padding:14px 16px;display:flex;gap:14px;align-items:center}
+.palmares[hidden]{display:none}
+.palmares svg{flex:none;width:52px;height:52px;color:var(--or)}
+.palmares b{display:block;font:800 1.5rem/1 var(--titre);text-transform:uppercase;color:var(--marine)}
+.palmares span{color:var(--doux);font-size:.88rem}
+.ligne.laureat{background:linear-gradient(90deg,color-mix(in srgb,var(--or) 14%,transparent),transparent 70%)}
+.ligne.laureat .rang{display:flex;align-items:center;justify-content:center}
+.ligne.laureat .rang svg{width:30px;height:30px;color:var(--or)}
+.vainqueur{display:inline-block;margin-left:6px;font:700 .68rem var(--texte);letter-spacing:.06em;text-transform:uppercase;color:var(--or);border:1px solid var(--or);border-radius:4px;padding:0 5px;vertical-align:middle}
 .plus{font:600 .85rem var(--texte);background:var(--carte);border:0;border-top:1px solid var(--trait);color:var(--marine);padding:9px;cursor:pointer;margin-top:auto}
 .note{color:var(--doux);font-size:.85rem;margin:0}
 footer{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:baseline;border-top:1px solid var(--trait);padding-top:14px}
@@ -84,6 +93,17 @@ footer a{color:var(--rouge);font-weight:700;text-decoration:none}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="laurier" viewBox="0 0 48 48">
+  <g fill="currentColor">
+    <path d="M24 44c-7-1-13-6-15-13-2-6-1-12 2-17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M24 44c7-1 13-6 15-13 2-6 1-12-2-17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <ellipse cx="9.5" cy="31" rx="2.2" ry="5" transform="rotate(-60 9.5 31)"/><ellipse cx="7.8" cy="23" rx="2.2" ry="5" transform="rotate(-85 7.8 23)"/>
+    <ellipse cx="9.5" cy="15.5" rx="2" ry="4.5" transform="rotate(-115 9.5 15.5)"/><ellipse cx="15" cy="38.5" rx="2.2" ry="5" transform="rotate(-35 15 38.5)"/>
+    <ellipse cx="38.5" cy="31" rx="2.2" ry="5" transform="rotate(60 38.5 31)"/><ellipse cx="40.2" cy="23" rx="2.2" ry="5" transform="rotate(85 40.2 23)"/>
+    <ellipse cx="38.5" cy="15.5" rx="2" ry="4.5" transform="rotate(115 38.5 15.5)"/><ellipse cx="33" cy="38.5" rx="2.2" ry="5" transform="rotate(35 33 38.5)"/>
+  </g>
+  <text x="24" y="30" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="17" fill="currentColor">1</text>
+</symbol></defs></svg>
 <div class="page">
   <header>
     <p class="sur">ASCCAL · Section cyclisme</p>
@@ -92,6 +112,11 @@ footer a{color:var(--rouge);font-weight:700;text-decoration:none}
     <span class="pastille" id="maj">Chargement des sorties…</span>
     <span class="pastille claire" id="debut" hidden></span>
   </header>
+
+  <div class="palmares" id="palmares" hidden>
+    <svg viewBox="0 0 48 48" aria-hidden="true"><use href="#laurier"/></svg>
+    <div><b>Palmarès 2026</b><span>Challenges clos au 31/12/2026 : bravo aux six vainqueurs, couronnés de lauriers. Les challenges 2027 démarrent bientôt ; choisissez « Année en cours » pour voir 2027.</span></div>
+  </div>
 
   <div class="chiffres" id="chiffres"></div>
 
@@ -103,6 +128,7 @@ footer a{color:var(--rouge);font-weight:700;text-decoration:none}
   <div class="outils">
     <input type="search" id="recherche" placeholder="Chercher un cycliste" aria-label="Chercher un cycliste">
     <select id="periode" aria-label="Période">
+      <option value="p2026">Palmarès 2026</option>
       <option value="annee">Année en cours</option>
       <option value="30j">30 derniers jours</option>
       <option value="7j">7 derniers jours</option>
@@ -145,11 +171,15 @@ const COLS = [
 ];
 const ORDRE=["Route","VTT","Gravel","Vélotaf","VAE","Home trainer"];
 let acts=[], adherents=new Set();
-const etat={disc:"Toutes", periode:"annee", tri:"km", sens:-1, q:"", ouverts:new Set()};
+// Jusqu'au 10/01/2027 inclus, le site s'ouvre sur le palmarès 2026 (challenges clos au 31/12/2026)
+const PALMARES="p2026", FIN_PALMARES="2027-01-10", FIN_2026="2026-12-31";
+const etat={disc:"Toutes", periode:new Date().toISOString().slice(0,10)<=FIN_PALMARES?PALMARES:"annee", tri:"km", sens:-1, q:"", ouverts:new Set()};
 const $=id=>document.getElementById(id);
 const el=(t,c,x)=>{const e=document.createElement(t); if(c) e.className=c; if(x!==undefined) e.textContent=x; return e;};
 const fmt=(v,d)=>v.toLocaleString("fr-FR",{minimumFractionDigits:d,maximumFractionDigits:d});
-const jours=n=>new Date(Date.now()-n*864e5).toISOString().slice(0,10);
+const jours=(n,ref)=>new Date((ref?Date.parse(ref+"T12:00:00Z"):Date.now())-n*864e5).toISOString().slice(0,10);
+const laurier=()=>{const s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.setAttribute("viewBox","0 0 48 48");s.setAttribute("aria-hidden","true");
+  const u=document.createElementNS("http://www.w3.org/2000/svg","use");u.setAttribute("href","#laurier");s.append(u);return s;};
 const simple=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 const semaine=c=>{const d=new Date(c+"T12:00:00Z");const j=(d.getUTCDay()+6)%7;d.setUTCDate(d.getUTCDate()-j+3);
   const a=new Date(Date.UTC(d.getUTCFullYear(),0,4));return d.getUTCFullYear()+"-"+(1+Math.round((d-a)/6048e5));};
@@ -164,6 +194,7 @@ function cumul(liste){
   return [...m.values()];
 }
 function dansPeriode(a,p){
+  if(p===PALMARES) return a.c.slice(0,4)==="2026";
   if(p==="annee") return a.c.slice(0,4)===String(new Date().getFullYear());
   if(p==="30j") return a.c>=jours(30);
   if(p==="7j") return a.c>=jours(7);
@@ -212,7 +243,8 @@ function defis(){
   const vr=vit.Route&&vit.Route.h?vit.Route.d/vit.Route.h:null, coef={};
   for(const k in vit){const v=vit[k].h?vit[k].d/vit[k].h:0;coef[k]=vr&&v?vr/v:1;}
   const coefTxt=ORDRE.filter(k=>coef[k]).map(k=>k+" × "+fmt(coef[k],2)).join(", ");
-  const r28=base.filter(a=>a.c>=jours(28)), p28=base.filter(a=>a.c<jours(28)&&a.c>=jours(56));
+  const fige=etat.periode===PALMARES, ref=fige?FIN_2026:null;
+  const r28=base.filter(a=>a.c>=jours(28,ref)&&(!fige||a.c<=FIN_2026)), p28=base.filter(a=>a.c<jours(28,ref)&&a.c>=jours(56,ref));
   const avant=new Map(cumul(p28).map(r=>[r.k,r.h]));
   const liste=[
     {t:"Le Forçat",c:"var(--rouge)",r:"Heures de selle cumulées. Une heure de VTT vaut une heure de route.",u:"h",d:1,
@@ -225,7 +257,7 @@ function defis(){
      x:c.map(r=>({p:r.p,v:Object.keys(r.parDisc).reduce((s,k)=>s+r.parDisc[k]*(coef[k]||1),0),sous:fmt(r.km,0)+" km réels"}))},
     {t:"Le Couteau suisse",c:"var(--vert)",r:"Nombre de disciplines pratiquées. À égalité, les heures départagent.",u:"disc.",d:0,
      x:c.map(r=>({p:r.p,v:r.discs.size,h:r.h,sous:ORDRE.filter(k=>r.discs.has(k)).join(", ")})).sort((a,b)=>b.h-a.h)},
-    {t:"La Fusée",c:"var(--ciel)",r:"Progression des heures roulées sur 28 jours par rapport aux 28 jours précédents (au moins 4 heures avant). Indépendant de la période choisie.",u:"%",d:0,
+    {t:"La Fusée",c:"var(--ciel)",r:"Progression des heures roulées sur 28 jours par rapport aux 28 jours précédents (au moins 4 heures avant). "+(fige?"Calculée au 31/12/2026.":"Indépendant de la période choisie."),u:"%",d:0,
      vide:"Il faut 8 semaines de relevés pour ce challenge.",
      x:cumul(r28).filter(r=>(avant.get(r.k)||0)>=4).map(r=>({p:r.p,v:100*(r.h/avant.get(r.k)-1),sous:fmt(avant.get(r.k),1)+" h → "+fmt(r.h,1)+" h"}))}
   ];
@@ -238,11 +270,13 @@ function defis(){
     const vus=tous.filter(cherche).slice(0,ouvert?999:5);
     if(!vus.length) art.append(el("div","vide",adherents.size?(tous.length?"Aucun cycliste pour cette recherche.":d.vide||"Pas encore de sorties relevées."):"La liste des adhérents n'est pas encore chargée."));
     for(const r of vus){
-      const l=el("div","ligne"+(r.rang<=3?" podium":"")), mil=el("div");
+      const l=el("div","ligne"+(r.rang<=3?" podium":"")+(fige&&r.rang===1?" laureat":"")), mil=el("div");
       const j=el("div","jauge"), b=el("i"); b.style.width=Math.max(2,100*r.v/max)+"%"; j.append(b);
-      mil.append(el("div","nom",r.p),el("div","sous",r.sous),j);
+      const nm=el("div","nom",r.p); if(fige&&r.rang===1) nm.append(el("span","vainqueur","Vainqueur 2026"));
+      mil.append(nm,el("div","sous",r.sous),j);
       const val=el("div","valeur",fmt(r.v,d.d)); val.append(el("small","",d.u));
-      l.append(el("div","rang",r.rang),mil,val); art.append(l);
+      const rg=el("div","rang",fige&&r.rang===1?undefined:r.rang); if(fige&&r.rang===1){rg.append(laurier());rg.setAttribute("aria-label","1er, vainqueur 2026");}
+      l.append(rg,mil,val); art.append(l);
     }
     if(tous.length>5&&!etat.q){
       const b=el("button","plus",ouvert?"Réduire":"Voir les "+tous.length+" classés"); b.type="button";
@@ -253,6 +287,7 @@ function defis(){
   }
 }
 function maj(){
+  $("palmares").hidden=etat.periode!==PALMARES; $("periode").value=etat.periode;
   document.querySelectorAll("#disciplines .puce").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===etat.disc));
   chiffres(); classement(); defis();
 }
